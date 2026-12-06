@@ -25,10 +25,11 @@ Thanks for stopping by - chai in hand, query in mind. 🍵
 
 I'm a Data Science & AI graduate from the University of Mumbai who believes that data is a tool, insight is the impact. My favourite part of the job is the quiet moment when a messy spreadsheet finally gives up its secret - and then turning that moment into something a person can actually act on.
 
-Right now I'm an STP Consultant at EnFuse Solutions, keeping AI/ML pipelines honest - validating data on AWS S3, auditing extractions, and preparing the ground-truth datasets that models learn from. Before that, I built a KPI intelligence framework for carbon monitoring at SequestraBionix, because I care about data that helps the planet too.
+Right now, I'm working on real estate data projects, focusing on automating data extraction and validation workflows. I've built automation processes using Playwright and Selenium to extract property images and project information from websites.
+My work also involves validating extracted real estate data, identifying bugs and inconsistencies, and investigating data-related issues using Elasticsearch. I'm also exploring Model Context Protocol (MCP) and its potential to connect AI systems with tools and automate complex workflows.
 
 - 🔍 **Focus:** Data Analysis & AI Automation
-- 💼 **Currently:** STP Consultant @ EnFuse Solutions
+- 💼 **Currently:** Data Analyst @ Houzeo
 - 🌱 **Learning:** Advanced ML, data engineering pipelines - and 日本語
 - 💬 **Ask me about:** dashboards, SQL puzzles, chess openings, or a good book
 - ♡ **Open to:** data roles with meaning - especially in sustainability
